@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../repo/.git"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "webon tap"
+	}
+}
